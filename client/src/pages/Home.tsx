@@ -4,29 +4,39 @@ export default function Home() {
   return (
     <div className="w-full">
       {/* Hero Section */}
-      <section className="relative w-full h-[85vh] flex items-center justify-center overflow-hidden">
+      <section className="relative w-full h-[90vh] flex items-center justify-center overflow-hidden bg-black">
         <div className="absolute inset-0 z-0">
           <img 
             src="/src/assets/images/hero_1.jpg" 
             alt="Lohagarh Fort Resort" 
-            className="w-full h-full object-cover object-center"
+            className="w-full h-full object-cover object-center opacity-60 scale-105"
           />
-          <div className="absolute inset-0 bg-black/40"></div>
+          <div className="absolute inset-0 bg-gradient-to-b from-black/60 via-transparent to-black/60"></div>
         </div>
         
-        <div className="relative z-10 text-center text-white px-4 max-w-4xl mx-auto flex flex-col items-center animate-in fade-in zoom-in duration-1000">
-          <span className="text-primary tracking-[0.3em] uppercase text-sm md:text-base font-semibold mb-6 block">Welcome to Royalty</span>
-          <h1 className="font-serif text-5xl md:text-7xl lg:text-8xl font-bold mb-8 leading-tight text-white drop-shadow-md">
-            Lohagarh Group
+        <div className="relative z-10 text-center text-white px-4 max-w-5xl mx-auto flex flex-col items-center animate-in fade-in slide-in-from-bottom-8 duration-1000">
+          <div className="w-12 h-[1px] bg-primary mb-8"></div>
+          <span className="text-primary tracking-[0.4em] uppercase text-xs md:text-sm font-bold mb-4 block">A Legacy of Excellence</span>
+          <h1 className="font-serif text-4xl md:text-6xl lg:text-7xl font-medium mb-8 leading-tight text-white tracking-tight">
+            The Pinnacle of <br/>
+            <span className="italic">Heritage Luxury</span>
           </h1>
-          <p className="text-lg md:text-xl font-light mb-12 max-w-2xl text-gray-200">
-            Experience the zenith of Indian heritage intertwined with unmatched modern luxury. A journey through time and elegance.
+          <p className="text-base md:text-lg font-light mb-12 max-w-xl text-gray-300 leading-relaxed tracking-wide">
+            Where time-honored traditions meet the sophistication of modern grace. Experience a sanctuary crafted for the discerning soul.
           </p>
-          <Link href="/hotels">
-            <a className="bg-primary text-primary-foreground px-10 py-4 text-sm font-bold uppercase tracking-widest hover:bg-white hover:text-black transition-all duration-300 border border-primary hover:border-white">
-              Discover Our Properties
-            </a>
-          </Link>
+          <div className="flex flex-col sm:flex-row gap-6">
+            <Link href="/hotels">
+              <a className="bg-primary text-primary-foreground px-12 py-4 text-xs font-bold uppercase tracking-[0.2em] hover:bg-white hover:text-black transition-all duration-500 border border-primary hover:border-white shadow-xl">
+                Explore Destinations
+              </a>
+            </Link>
+            <Link href="/contact">
+              <a className="bg-transparent text-white px-12 py-4 text-xs font-bold uppercase tracking-[0.2em] hover:bg-white/10 transition-all duration-500 border border-white/30 backdrop-blur-sm">
+                Reserve Stay
+              </a>
+            </Link>
+          </div>
+          <div className="w-12 h-[1px] bg-primary mt-12"></div>
         </div>
       </section>
 
