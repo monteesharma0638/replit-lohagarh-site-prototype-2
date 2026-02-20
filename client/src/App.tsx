@@ -12,6 +12,7 @@ import Footer from "@/components/layout/Footer";
 import Home from "@/pages/Home";
 import About from "@/pages/About";
 import Hotels from "@/pages/Hotels";
+import PropertyDetail from "@/pages/PropertyDetail";
 import Experiences from "@/pages/Experiences";
 import Attractions from "@/pages/Attractions";
 import Awards from "@/pages/Awards";
@@ -27,6 +28,7 @@ function Router() {
           <Route path="/" component={Home} />
           <Route path="/about" component={About} />
           <Route path="/hotels" component={Hotels} />
+          <Route path="/hotels/:slug" component={PropertyDetail} />
           <Route path="/experiences" component={Experiences} />
           <Route path="/attractions" component={Attractions} />
           <Route path="/awards" component={Awards} />

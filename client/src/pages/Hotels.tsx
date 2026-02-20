@@ -5,6 +5,7 @@ export default function Hotels() {
     {
       name: "Sonagarh Fort Resort",
       status: "Upcoming Project",
+      slug: "sonagarh-fort",
       url: "https://sonagarhfortresort.com",
       location: "Rajasthan",
       image: "/src/assets/images/hero_1.jpg",
@@ -13,6 +14,7 @@ export default function Hotels() {
     {
       name: "Lohagarh Fort Resort",
       status: "Now Open",
+      slug: "lohagarh-fort-jaipur",
       url: "https://www.lohagarhfortresort.in",
       location: "Jaipur",
       image: "/src/assets/images/hero_2.jpg",
@@ -21,6 +23,7 @@ export default function Hotels() {
     {
       name: "Lohagarh Desert Resort",
       status: "Now Open",
+      slug: "lohagarh-desert-jaisalmer",
       url: "https://lohagarhdesertresortjaisalmer.com",
       location: "Jaisalmer",
       image: "/src/assets/images/gallery-details.jpg",
@@ -29,6 +32,7 @@ export default function Hotels() {
     {
       name: "Townhall Restaurant & Events",
       status: "Now Open",
+      slug: "townhall-restaurant",
       url: "https://townhallrestaurantandevents.com",
       location: "Bharatpur",
       image: "/src/assets/images/section-restaurant.jpg",
@@ -37,6 +41,7 @@ export default function Hotels() {
     {
       name: "Mahalkhas",
       status: "Now Open",
+      slug: "mahalkhas",
       url: "https://mahalkhas.in",
       location: "Bharatpur",
       image: "/src/assets/images/section-room.jpg",
@@ -45,6 +50,7 @@ export default function Hotels() {
     {
       name: "Kothi Lohagarh",
       status: "Now Open",
+      slug: "kothi-lohagarh",
       url: "#",
       location: "Kanota, Jaipur",
       image: "/src/assets/images/gallery-wedding.jpg",
@@ -53,14 +59,43 @@ export default function Hotels() {
     {
       name: "Lohagarh Corbett Resort",
       status: "Now Open",
+      slug: "lohagarh-corbett",
       url: "#",
       location: "Jim Corbett, Uttarakhand",
       image: "/src/assets/images/gallery-pool.jpg",
       description: "The best resort in Jim Corbett for wildlife enthusiasts seeking luxury amidst nature."
     },
     {
+      name: "Sonagarh Executive Suites",
+      status: "Business",
+      slug: "sonagarh-suites",
+      url: "#",
+      location: "Rajasthan",
+      image: "/src/assets/images/hero_2.jpg",
+      description: "Ultra-luxury business suites within the Sonagarh complex offering personalized butler service."
+    },
+    {
+      name: "Desert Oasis Spa",
+      status: "Wellness",
+      slug: "desert-oasis",
+      url: "#",
+      location: "Jaisalmer",
+      image: "/src/assets/images/section-spa.jpg",
+      description: "A tranquil sanctuary offering desert-inspired wellness treatments and Ayurvedic therapies."
+    },
+    {
+      name: "The Jaipur Wedding Pavilion",
+      status: "Events",
+      slug: "jaipur-wedding-pavilion",
+      url: "#",
+      location: "Jaipur",
+      image: "/src/assets/images/gallery-wedding.jpg",
+      description: "The largest dedicated luxury wedding venue in the Lohagarh portfolio for grand celebrations."
+    },
+    {
       name: "Lohagarh Handicraft",
       status: "Retail",
+      slug: "lohagarh-handicraft",
       url: "https://lohagarhhandicraft.com/",
       location: "Global",
       image: "/src/assets/images/gallery-details.jpg",
@@ -101,14 +136,15 @@ export default function Hotels() {
                   <p className="text-muted-foreground leading-relaxed mb-8">{hotel.description}</p>
                 </div>
                 <div>
-                  {hotel.url !== "#" ? (
-                    <a href={hotel.url} target="_blank" rel="noopener noreferrer" className="inline-block border border-black px-8 py-3 text-sm font-bold uppercase tracking-widest hover:bg-black hover:text-white transition-colors">
-                      Visit Website
+                  <Link href={`/hotels/${hotel.slug}`}>
+                    <a className="inline-block border border-black px-8 py-3 text-sm font-bold uppercase tracking-widest hover:bg-black hover:text-white transition-colors mr-4">
+                      View Details
                     </a>
-                  ) : (
-                    <button className="inline-block border border-black px-8 py-3 text-sm font-bold uppercase tracking-widest hover:bg-black hover:text-white transition-colors opacity-50 cursor-not-allowed">
-                      Details Soon
-                    </button>
+                  </Link>
+                  {hotel.url !== "#" && (
+                    <a href={hotel.url} target="_blank" rel="noopener noreferrer" className="inline-block text-primary text-xs font-bold uppercase tracking-widest hover:underline">
+                      Official Site
+                    </a>
                   )}
                 </div>
               </div>
